@@ -8,7 +8,20 @@ app_license = "mit"
 # Apps
 # ------------------
 
-# required_apps = []
+required_apps = ["erpnext"]
+
+doctype_js = {
+    "Monzo Settings": "public/js/monzo_settings.js"
+}
+
+scheduler_events = {
+	"hourly": [
+		"monzo_integration.api.transactions.fetch_transactions"
+	]
+}
+
+
+
 
 # Each item in the list will be shown as an app in the apps page
 # add_to_apps_screen = [
